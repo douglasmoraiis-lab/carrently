@@ -12,27 +12,18 @@ const imagens = [Img1, Img2, Img3, Img4, Img5, Img6, Img7, Img8];
 
 const Carousel: React.FC = () => {
   return (
-    <div  className=""
-      style={{
-        display: "flex",
-        justifyContent: "center", 
-        alignItems: "center",     
-        gap: "60px",              
-        padding: "180px 0",        
-        backgroundColor: "#ECEEF4",
-     
-      }}
+    <div
+      className="flex flex-wrap justify-center items-center gap-12 sm:gap-16 py-20 sm:py-32 bg-[#ECEEF4] px-4"
     >
       {imagens.map((img, index) => (
         <img
           key={index}
           src={img}
           alt={`Imagem ${index + 1}`}
-          style={{ width: "100px", height: "auto" }}
+          className="w-20 sm:w-24 md:w-28 lg:w-32 h-auto object-contain"
         />
       ))}
     </div>
   );
 };
-
 export default Carousel;

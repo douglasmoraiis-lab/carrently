@@ -1,4 +1,3 @@
-// src/components/Button.tsx
 import React from 'react';
 
 type ButtonVariant = 'primary' | 'secondary';
@@ -9,7 +8,8 @@ interface ButtonProps {
 }
 
 const Button: React.FC<ButtonProps> = ({ label, variant }) => {
-  const baseClasses = "py-3 px-10 rounded font-semibold transition-all duration-300 ease-in-out text-sm";
+  const baseClasses =
+    "py-3 px-10 rounded font-semibold transition-all duration-300 ease-in-out text-sm w-full sm:w-auto";
 
   const variantClasses = {
     primary: "bg-red-600 text-white hover:bg-red-700 shadow-md",

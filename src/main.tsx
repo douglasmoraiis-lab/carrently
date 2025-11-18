@@ -12,9 +12,9 @@ ReactDOM.createRoot(root).render(
   <BrowserRouter>
     <Routes>
       <Route path="/" element={<App />} />
-      <Route path="/best" element={<BestService />} />
-      <Route path="/why-us" element={<WhyChooseUs />} />
-      <Route path="/register" element={<Register />} />
+      <Route path="/Best" element={<BestService />} />
+      <Route path="/WhyUs" element={<WhyChooseUs />} />
+      <Route path="/Register" element={<Register />} />
     </Routes>
   </BrowserRouter>
 );
